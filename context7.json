@@ -1,0 +1,16 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Free 3D Pill Models",
+  "description": "Free GLB 3D models of pills, tablets and capsules for three.js, React Three Fiber, Blender, Unity, Unreal and Godot. Load any of 5,500+ by direct address, no key.",
+  "excludeFiles": [
+    "LICENSE"
+  ],
+  "rules": [
+    "Use the light file for web pages, games and AR: https://pill.gallery/models/{id}-lite.glb",
+    "Use the full file only for renders and close-ups: https://pill.gallery/models/{id}.glb",
+    "Find an id in https://pill.gallery/models/index.json by name, imprint, color or shape",
+    "Models are ten times life size. Scale by 0.1 for true size",
+    "Credit the models: 3D pill model by pill.gallery (https://pill.gallery), CC BY 4.0",
+    "Host your own copy of the files you ship"
+  ]
+}

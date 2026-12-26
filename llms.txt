@@ -1,9 +1,11 @@
 # Free 3D pill models
 
-> 48 GLB models of tablets and capsules in this repo, and 5,500+ more by direct address at https://pill.gallery. CC BY 4.0, no key needed.
+> 3D models of tablets and capsules (GLB, CC BY 4.0). 48 in this repo in a full and a light version, and 5,500+ more by direct address at https://pill.gallery. No key needed.
 
-- Any model: https://pill.gallery/models/{id}.glb
+- For a web page, game or AR, use the light file, 45 to 300 KB: https://pill.gallery/models/{id}-lite.glb
+- For renders and close-ups, use the full file, 1 to 8 MB: https://pill.gallery/models/{id}.glb
+- Example: https://pill.gallery/models/nitroglycerin-9-tcl1223-lite.glb (clear capsule with beads)
 - Every id, with drug, imprint, color, shape and size: https://pill.gallery/models/index.json
 - Generic pills as CSV: catalog.csv
-- Files in this repo: models/*.glb, named by look and drug, for example models/green-and-clear-yellow-capsule-nitroglycerin-er-9-mg.glb
+- Files in this repo: models-light/*.glb and models/*.glb, named by look and drug, for example models-light/green-and-clear-yellow-capsule-nitroglycerin-er-9-mg.glb
 - Scale: ten times life size (0.1 for true size). Credit: 3D pill model by pill.gallery (https://pill.gallery), CC BY 4.0
