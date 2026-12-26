@@ -1,5 +1,7 @@
 # Free 3D pill models (GLB)
 
+![24 of the 3D pill models: tablets, two-tone capsules, softgels and a bead-filled capsule](cover.png)
+
 48 detailed 3D models of real tablets and capsules, free for any project, plus direct links to **5,500+ more** at [pill.gallery](https://pill.gallery/3d-models/). Made for Blender, three.js, React Three Fiber, Unity, Unreal, Godot, AR and video.
 
 - **Format:** GLB (glTF 2.0), one file per pill, materials included
@@ -58,6 +60,8 @@ const blueCapsules = models.filter(m => m.shape === 'capsule' && /blue/i.test(m.
 ```
 
 ## Models in this repo
+
+Want them all at once? [`packs/pill-pack-24.glb`](packs/pill-pack-24.glb) is the scene above, 24 pills in one file (76 MB).
 
 <table>
 <tr><td align="center" width="25%"><a href="models/green-and-clear-yellow-capsule-nitroglycerin-er-9-mg.glb"><img src="previews/green-and-clear-yellow-capsule-nitroglycerin-er-9-mg.jpg" width="180" alt="Green and clear yellow capsule 3D model, Nitroglycerin ER 9 mg"></a><br><b>Green and clear yellow capsule</b><br>Nitroglycerin ER 9 mg<br><a href="models/green-and-clear-yellow-capsule-nitroglycerin-er-9-mg.glb">Download GLB</a></td><td align="center" width="25%"><a href="models/pale-yellow-and-clear-capsule-indomethacin-er-75-mg.glb"><img src="previews/pale-yellow-and-clear-capsule-indomethacin-er-75-mg.jpg" width="180" alt="Pale yellow and clear capsule 3D model, Indomethacin ER 75 mg"></a><br><b>Pale yellow and clear capsule</b><br>Indomethacin ER 75 mg<br><a href="models/pale-yellow-and-clear-capsule-indomethacin-er-75-mg.glb">Download GLB</a></td><td align="center" width="25%"><a href="models/blue-oval-tablet-alprazolam-1-mg.glb"><img src="previews/blue-oval-tablet-alprazolam-1-mg.jpg" width="180" alt="Blue oval tablet 3D model, Alprazolam 1 mg"></a><br><b>Blue oval tablet</b><br>Alprazolam 1 mg<br><a href="models/blue-oval-tablet-alprazolam-1-mg.glb">Download GLB</a></td><td align="center" width="25%"><a href="models/yellow-round-tablet-clonazepam-1-mg.glb"><img src="previews/yellow-round-tablet-clonazepam-1-mg.jpg" width="180" alt="Yellow round tablet 3D model, Clonazepam 1 mg"></a><br><b>Yellow round tablet</b><br>Clonazepam 1 mg<br><a href="models/yellow-round-tablet-clonazepam-1-mg.glb">Download GLB</a></td></tr>
